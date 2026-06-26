@@ -3,10 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="theme.css" />
     <title>Image-Editor</title>
   </head>
+
   <body>
     <main>
       <section>
@@ -16,12 +21,23 @@
               Choose image
               <input type="file" id="image-input" accept="image/*" hidden />
             </label>
-            <button class="btn">Reset</button>
-            <button class="btn">Download</button>
+            <button class="btn" id="reset-btn">Reset</button>
+            <button class="btn" id="download-btn">Download</button>
           </div>
-          <div class="bottom"></div>
+          <div class="bottom">
+            <div class="placeholder">
+              <i class="ri-image-line"></i>
+              <p>Choose an image to start editing</p>
+            </div>
+            <canvas id="image-canvas"></canvas>
+          </div>
         </div>
-        <div class="right"></div>
+        <div class="right">
+          <h2>Filters</h2>
+          <div class="filters"></div>
+          <h2>Presets</h2>
+          <div class="presets"></div>
+        </div>
       </section>
     </main>
 
